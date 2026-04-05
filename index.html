@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Learning Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>AI Learning Assistant</h1>
+  <p class="subtitle">AI-powered learning assistant for students with learning differences</p>
+
+  <label for="api-key">Gemini API Key</label>
+  <input type="password" id="api-key" placeholder="Paste your Gemini API key..." />
+
+  <label for="profile">Learning Profile</label>
+  <select id="profile">
+    <option value="">-- Select a profile --</option>
+    <option value="adhd">ADHD</option>
+    <option value="dyslexia">Dyslexia</option>
+    <option value="asd">ASD</option>
+  </select>
+  <p id="profile-desc" class="profile-desc"></p>
+
+  <label for="notes">Paste Your Notes or Reading Material</label>
+  <textarea id="notes" rows="8" placeholder="Paste material to convert to learning profile format here"></textarea>
+
+  <button type="button" id="btn-generate">Generate Study Guide</button>
+
+  <hr />
+
+  <label>Concept Summary</label>
+  <div class="output-wrapper">
+    <div class="output-box" id="output-summary">Adapted summary will appear here...</div>
+    <button class="copy-btn" data-target="output-summary">Copy</button>
+  </div>
+
+  <label>Practice Questions</label>
+  <div class="output-wrapper">
+    <div class="output-box" id="output-questions">Practice questions will appear here...</div>
+    <button class="copy-btn" data-target="output-questions">Copy</button>
+  </div>
+
+  <hr />
+
+  <label for="question">Follow-up Question</label>
+  <div class="qa-row">
+    <input type="text" id="question" placeholder="Example: Can you explain the second concept again?" />
+    <button type="button" id="btn-ask">Ask</button>
+  </div>
+
+  <label>Answer</label>
+  <div class="output-wrapper">
+    <div class="output-box" id="output-answer">Answer will appear here...</div>
+    <button class="copy-btn" data-target="output-answer">Copy</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
